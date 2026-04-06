@@ -25,7 +25,7 @@ githubClient.use(({ request }, next) => {
 
 export { githubClient };
 
-export const repositoryStore = new RepositoryModel('idea2app');
+export const repositoryStore = new RepositoryModel('jidianngo');
 
 type UploadedFile = Record<'originalname' | 'filename' | 'location', string>;
 /**
