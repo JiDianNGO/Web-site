@@ -1,20 +1,20 @@
 {
-  "name": "web-site scaffold",
-  "short_name": "Next.ts demo",
+  "name": "奇点公益官网",
+  "short_name": "奇点公益",
   "start_url": ".",
   "description": "Lark project scaffold based on TypeScript, React, Next.js, Bootstrap & Workbox.",
   "scope": "/",
   "display": "standalone",
   "orientation": "any",
-  "lang": "en-US",
+  "lang": "zh-CN",
   "dir": "ltr",
   "theme_color": "rgba(0,0,0,0.5)",
   "background_color": "transparent",
   "icons": [
     {
-      "src": "typescript.png",
+      "src": "https://github.com/JiDianNGO.png",
       "type": "image/png",
-      "sizes": "280x280"
+      "sizes": "248x248"
     }
   ]
 }
